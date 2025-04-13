@@ -28,10 +28,11 @@ When purchasing online, be sure to:
 
 Buying online gives you the freedom to compare birds from various breeders, ensuring you find one that matches your lifestyle and expectations perfectly.
 
-**Finding [Parrots for Sale Near Me]**(https://lewisparrots.co.uk/african-grey/) – The Local Advantage
+****Finding [Parrots for Sale Near Me](https://lewisparrots.co.uk/african-grey/) **– The Local Advantage
+
 If you’d prefer to meet your bird in person before bringing them home, a quick search for parrots for sale near me can lead you to local breeders, bird shops, or adoption centers offering hand-tamed African Greys.
 
-The benefits of buying locally include:
+**The benefits of buying locally include:**
 
 Face-to-face interaction with the breeder and the bird
 
@@ -53,11 +54,13 @@ Daily conversations that will surprise and delight you
 Cognitive games and puzzles to keep them mentally sharp
 A companion that mimics your voice and learns your routines
 Emotional comfort from a pet that truly connects with you
-Tips for New African Grey Owners, [click here](https://lewisparrots.co.uk/african-grey/)
+
+**Tips for New African Grey Owners**, [click here](https://lewisparrots.co.uk/african-grey/)
+
 If you’re new to owning parrots, here are a few quick tips to help your new feathered friend thrive:
 🦜 Provide a spacious cage with plenty of toys and perches 🦜 Feed a balanced diet of pellets, fruits, vegetables, and occasional nuts 🦜 Spend time each day bonding and talking with your parrot 🦜 Schedule regular vet visits with an avian specialist 🦜 Be patient—building trust takes time, but it’s worth every moment
 
-Ready to Find Your African Grey?
+**Ready to Find Your African Grey?**
 
 Whether you’re searching for [parrots for sale near me](https://lewisparrots.co.uk/) or you’ve decided to buy African Grey Parrots online, you’re on the right path to welcoming a brilliant, affectionate, and endlessly entertaining companion into your life.
 African Greys are more than pets—they’re partners, confidants, and lifelong friends. Hand-tamed and full of personality, they’ll make you laugh, keep you company, and surprise you with their smarts every single day.
